@@ -93,4 +93,4 @@ The server is operational, and its configuration and documentation will continue
 
 ## Architecture
 
-![Home Server Architecture](architecture/architecture.png)
+![Home Server Architecture](<architecture/Home Server Architecture Infographic.png>)
