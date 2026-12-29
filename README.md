@@ -90,3 +90,7 @@ Areas explored include:
 **Active project.**
 
 The server is operational, and its configuration and documentation will continue to evolve as new services and improvements are introduced.
+
+## Architecture
+
+![Home Server Architecture](architecture/architecture.png)
